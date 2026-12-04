@@ -59,6 +59,7 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 	- [Online Compiler](#online-compiler)
 	- [Debugger](#debugger)
 	- [Integrated Development Environment](#integrated-development-environment)
+	- [AI Coding Assistants](#ai-coding-assistants)
 	- [Build Systems](#build-systems)
 	- [Static Code Analysis](#static-code-analysis)
 	- [Coding Style Tools](#coding-style-tools)
@@ -1522,6 +1523,11 @@ regular expression pattern matching. [BSD] [website](https://pcre2project.github
 * [Xcode](https://developer.apple.com/xcode/) - Developed by Apple.
 * [YouCompleteMe](https://github.com/ycm-core/YouCompleteMe) - YouCompleteMe is a fast, as-you-type, fuzzy-search code completion engine for Vim.
 * [C Playground - Online C Programming IDE](https://programiz.pro/ide/c) - An online IDE to practice C Programming where you can write, edit, and run code online.
+
+## AI Coding Assistants
+*AI coding agents and assistants used for C++ development*
+
+* [agentty](https://github.com/agentty-org/agentty) - An AI coding agent harness for the terminal, written in C++26 and shipped as a single static binary. [MIT] [website](https://agentty.org)
 
 ## Build Systems
 
