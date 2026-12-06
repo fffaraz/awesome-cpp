@@ -1575,6 +1575,7 @@ regular expression pattern matching. [BSD] [website](https://pcre2project.github
 * [Trunk](https://trunk.io) - Toolkit to check, test, merge, and monitor code.
 * [CodeCompass](https://github.com/Ericsson/CodeCompass) - An open-source code comprehension tool for large C/C++ projects. [GPL-3.0]
 * [CodeChecker](https://github.com/Ericsson/codechecker) - An analyzer tooling, defect database and viewer extension for the Clang Static Analyzer and Clang-Tidy. [Apache-2.0]
+* [OSV Supply Chain Vulnerabilities MCP](https://github.com/theluckystrike/osv-supply-chain-vulnerabilities-mcp) - Zero-key MCP server for auditing C and C++ OSS-Fuzz and CVE advisories via OSV.dev. [MIT]
 
 ## Coding Style Tools
 
