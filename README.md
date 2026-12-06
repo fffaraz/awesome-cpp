@@ -1717,6 +1717,7 @@ regular expression pattern matching. [BSD] [website](https://pcre2project.github
 * [C++ Resources](https://andreasfertig.com/cpp-resources/) - A collection of C++ resources including books, articles, and tools.
 * [CppPatterns](https://github.com/sftrabbit/CppPatterns-Patterns) - A repository of modern C++ patterns and idioms. [website](https://cpppatterns.com)
 * [Function Pointers](https://github.com/jerryryle/fuckingfunctionpointers.com) - A guide to understanding function pointers in C/C++.
+* [DiffDojo C++ Code Review Practice](https://app.diffdojo.com/cpp) - Review C++ pull requests with planted bugs and get graded on what you catch.
 
 
 ## Weblogs
