@@ -797,6 +797,7 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 * [rpclib](https://github.com/rpclib/rpclib) - A modern C++ msgpack-RPC server and client library. [MIT]
 * [simple-rpc-cpp](https://github.com/pearu/simple-rpc-cpp) - A simple RPC wrapper generator to C/C++ functions. [BSD]
 * [SRPC](https://github.com/sogou/srpc) - A lightweight RPC system that supports multiple protocols and OpenTelemetry. [Apache2]
+* [svarg](https://github.com/kelbon/svarg) - Specification compiler, "LLVM for APIs". Full OpenAPI 3.1 support and a C++ backend out of the box. [Apache-2.0]
 * [WAMP](https://wamp.ws/) - Provides RPC and pub/sub messaging patterns. (various implementations, various languages)
 * [xmlrpc-c](https://xmlrpc-c.sourceforge.net/) - A lightweight RPC library based on XML and HTTP. [BSD]
 
@@ -1021,6 +1022,7 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 * [evpp](https://github.com/Qihoo360/evpp) - C++ high performance networking with TCP/UDP/HTTP protocols. [BSD]
 * [FTP client for C++](https://github.com/embeddedmz/ftpclient-cpp) - C++ client for making FTP requests. [MIT]
 * [H2O](https://github.com/h2o/h2o) - An optimized HTTP server with support for HTTP/1.x and HTTP/2. It can also be used as a library. [MIT]
+* [hidi](https://github.com/kelbon/hidi) - HTTP/2 client and server library for C++20 on coroutines, compliant with RFC 9113. [Apache-2.0]
 * [KCP](https://github.com/skywind3000/kcp/blob/master/README.en.md) - A fast and reliable ARQ protocol that helps applications to reduce network latency. [MIT]
 * [libcurl](https://curl.haxx.se/libcurl/) - Multiprotocol file transfer library. [MIT/X derivate license]
 * [libhttpserver](https://github.com/etr/libhttpserver) - C++ library for creating an embedded Rest HTTP server (and more). [LGPL2.1]
@@ -1288,6 +1290,7 @@ regular expression pattern matching. [BSD] [website](https://pcre2project.github
 ## Web Application Framework
 
 * [aeronet](https://github.com/sjanel/aeronet) - High-performance, modular C++ HTTP/1.1, HTTP/2 and WebSocket microservices framework focused on performance and scalability. [MIT]
+* [BT-YE](https://github.com/kelbon/BT-YE) - Framework for HTTP/2 services: server and client generated from an OpenAPI spec. Complete OpenAPI 3.1 support. Fast, proven by HTTP arena benchmark [Apache-2.0]
 * [Civetweb](https://github.com/civetweb/civetweb) - Provides easy to use, powerful, C/C++ embeddable web server with optional CGI, SSL and Lua support. [MIT]
 * [C++ REST SDK](https://github.com/Microsoft/cpprestsdk) - Microsoft project for cloud-based client-server communication in native code using a modern asynchronous C++ API design. [MIT]
 * [CppCMS](https://cppcms.com/) - A Free High Performance Web Development Framework (not a CMS). [LGPLv3]
