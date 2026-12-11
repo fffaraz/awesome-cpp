@@ -1634,7 +1634,7 @@ regular expression pattern matching. [BSD] [website](https://pcre2project.github
 * [C++ Compilation](https://github.com/green7ea/cpp-compilation) - A short description of the C++ compilation process.
 * [Books on C++17](https://blogs.msdn.microsoft.com/vcblog/2018/09/25/books-on-c17/) - A list of books on C++17.
 * [modern-cpp-features](https://github.com/AnthonyCalandra/modern-cpp-features) - A cheatsheet of modern C++ language and library features.
-* [Modern C++ Cheatsheet](https://github.com/muqsitnawaz/modern-cpp-cheatsheet) - Best practices of modern C++, with examples. [MIT]
+* [Modern C++ Cheatsheet](https://github.com/muqsitnawaz/modern-cpp-cheatsheet) - The rules of Effective Modern C++ condensed into one page: type deduction, move semantics, smart pointers and lambdas. [MIT]
 * [Choosing Some C++ Over C](https://medium.com/@davidtstrauss/choosing-some-c-over-c-f5acb3dce4f5) - An article about when to use C++ instead of C.
 * [C++ 17 Features](https://www.bfilipek.com/2017/01/cpp17features.html) - A comprehensive list of C++17 features.
 * [Master C Programming with Open Source Books](https://www.ossblog.org/master-c-programming-with-open-source-books/) - A curated list of open source books for learning C programming.
