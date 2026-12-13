@@ -63,6 +63,7 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 	- [Static Code Analysis](#static-code-analysis)
 	- [Coding Style Tools](#coding-style-tools)
 	- [Formal Verification](#formal-verification)
+	- [Concolic Analysis](#concolic-analysis)
 - [Resources](#resources)
 	- [API Design](#api-design)
 	- [Articles](#articles)
@@ -1594,6 +1595,13 @@ regular expression pattern matching. [BSD] [website](https://pcre2project.github
 * [CppVerify](https://swayaminsync.github.io/cpp-verify/) - Extending C++ to support Program Verification using SMT solvers. [Apache2]
 * [Frama-Clang](https://frama-c.com/fc-plugins/frama-clang.html) - C++ front-end to [Frama-C](https://www.frama-c.com/), based on the clang compiler. [LGPL]
 * [ESBMC](https://esbmc.github.io/) - The efficient SMT-based context-bounded model checker (ESBMC). [Apache2/BSD-4-Clause]
+
+## Concolic Analysis
+*Tools for concolic analysis and symbolic execution of C++ code.*
+
+* [KLEE](https://klee-se.org/) - KLEE is a dynamic symbolic execution engine built on top of the LLVM compiler infrastructure. [NCSA]
+* [SymCC](https://github.com/eurecom-s3/symcc) - Efficient compiler-based symbolic execution [GPL-3.0]
+* [Owi](https://github.com/OCamlPro/owi) - Seamless program analysis for C, C++, Go, Haskell, LLVM, Rust, Wasm and Zig. [AGPL-3.0]
  
 # Resources
 *Various resources, such as books, websites, and articles for improving your C++ development skills and knowledge.*
