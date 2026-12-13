@@ -1291,6 +1291,7 @@ regular expression pattern matching. [BSD] [website](https://pcre2project.github
 * [Civetweb](https://github.com/civetweb/civetweb) - Provides easy to use, powerful, C/C++ embeddable web server with optional CGI, SSL and Lua support. [MIT]
 * [C++ REST SDK](https://github.com/Microsoft/cpprestsdk) - Microsoft project for cloud-based client-server communication in native code using a modern asynchronous C++ API design. [MIT]
 * [CppCMS](https://cppcms.com/) - A Free High Performance Web Development Framework (not a CMS). [LGPLv3]
+* [crocket](https://github.com/sean3z/crocket) - A C++26 web framework where handlers are plain functions, routes are mounted from static reflection, and the same structs become JSON, protobuf and OpenAPI. [MIT] [website](https://crocket.dev)
 * [Crow](https://github.com/CrowCpp/Crow) - Crow is a C++ microframework for running web services. It uses routing similar to Python's Flask. [BSD] [website](https://crowcpp.org)
 * [Cutelyst](https://github.com/cutelyst/cutelyst) - A C++ Web Framework built on top of Qt, using the simple approach of Catalyst (Perl) framework. [BSD-3-Clause] [website](https://cutelyst.org/)
 * [Drogon](https://github.com/an-tao/drogon) - A C++17/20 based, high-performance HTTP application framework. [MIT]
