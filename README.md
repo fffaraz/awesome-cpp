@@ -167,7 +167,7 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 
 * [Asio](https://github.com/chriskohlhoff/asio/) - A cross-platform C++ library for network and low-level I/O programming that provides developers with a consistent asynchronous model using a modern C++ approach. [Boost] [website](https://think-async.com/)
 * [Boost.Asio](https://github.com/boostorg/asio) - A cross-platform C++ library for network and low-level I/O programming. [Boost] [website](https://boost.org/libs/asio)
-* [Boost.Capy](https://develop.capy.cpp.al/capy/index.html) - Capy is a compiled C++20 library for writing asynchronous, event-driven programs with coroutines, buffers, and streams. [Boost]
+* [Boost.Capy](https://github.com/cppalliance/capy) - Capy is a compiled C++20 library for writing asynchronous, event-driven programs with coroutines, buffers, and streams. [Boost] [website](https://develop.capy.cpp.al/capy/index.html)
 * [C++ Actor Framework](https://github.com/actor-framework/actor-framework) - An Open Source Implementation of the Actor Model in C++. [BSD-3-Clause] [website](https://actor-framework.org/)
 * [Ichor](https://github.com/volt-software/ichor) - An event queue which focuses on thread safety and provides dependency injection. [MIT]
 * [libev](https://libev.schmorp.de/) - A full-featured and high-performance event loop that is loosely modelled after libevent, but without its limitations and bugs. [BSD and GPL]
