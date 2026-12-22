@@ -1393,7 +1393,7 @@ regular expression pattern matching. [BSD] [website](https://pcre2project.github
 * [mio](https://github.com/mandreyel/mio) - Cross-platform C++11 header-only library for memory mapped file IO. [MIT]
 * [MPark.Variant](https://github.com/mpark/variant) - C++17 `std::variant` for C++11/14/17. [BSL-1.0]
 * [MPH](https://github.com/qlibs/mph) - C++20 [Minimal] Static Perfect Hash library. [MIT]
-* [Patternia](https://github.com/sentomk/patternia) - Providing pattern matching for modern c++. [MIT] [website](https://patternia.tech/)
+* [Patternia](https://github.com/patternia/patternia) - Providing pattern matching for modern c++. [MIT] [website](https://patternia.cc/)
 * [PEGTL](https://github.com/taocpp/PEGTL) - The Parsing Expression Grammar Template Library. [MIT]
 * [Pipes](https://github.com/joboccara/pipes) - Pipelines for expressive code on collections in C++. [MIT]
 * [pprint](https://github.com/p-ranav/pprint) - Pretty Printer for Modern C++. [MIT]
