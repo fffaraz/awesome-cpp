@@ -1466,6 +1466,7 @@ regular expression pattern matching. [BSD] [website](https://pcre2project.github
 * [c](https://github.com/ryanmjacobs/c) - Compile and execute C "scripts" in one go! [MIT]
 * [Clang](https://clang.llvm.org/) - A C compiler for LLVM. Supports C++11/14/1z C11. Developed by LLVM Team. [NCSA]
 * [Fil-C](https://fil-c.org/) - a fanatically compatible memory-safe implementation of C and C++.
+* [ftlc](https://github.com/rysana-os/ftlc) - A fast C23 and C++23 compiler with its own runtime and library. [MIT]
 * [GCC](https://gcc.gnu.org/) - GNU Compiler Collection. Supports C++11/14/1z C11 and OpenMP. [GNU GPL3]
 * [PCC](https://github.com/IanHarvey/pcc) - A very old C compiler. Supports C99.
 * [AMD C++ Compiler](https://www.amd.com/en/developer/aocc.html) - Developed by AMD.
